@@ -49,3 +49,836 @@
 20260129 222931.736 INFO             PET0 ESMF_PIO                    : enabled
 20260129 222931.736 INFO             PET0 ESMF_YAMLCPP                : enabled
 20260129 223037.118 INFO             PET0 Finalizing ESMF
+20260130 010947.720 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 010947.720 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 010947.720 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 010947.720 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 010947.720 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 010947.720 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 010947.720 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 010947.720 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 010947.720 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 010947.720 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 010947.721 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 010947.721 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 010947.721 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 010947.721 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 010947.721 INFO             PET0 ESMF_PIO                    : enabled
+20260130 010947.721 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 010947.721 INFO             PET0 Finalizing ESMF
+20260130 010949.124 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 010949.124 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 010949.124 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 010949.124 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 010949.124 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 010949.124 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 010949.124 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 010949.124 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 010949.124 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 010949.124 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 010949.125 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 010949.125 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 010949.125 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 010949.125 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 010949.125 INFO             PET0 ESMF_PIO                    : enabled
+20260130 010949.125 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 010949.125 INFO             PET0 Finalizing ESMF
+20260130 010950.559 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 010950.559 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 010950.559 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 010950.559 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 010950.559 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 010950.559 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 010950.559 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 010950.559 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 010950.559 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 010950.559 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 010950.559 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 010950.559 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 010950.559 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 010950.559 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 010950.559 INFO             PET0 ESMF_PIO                    : enabled
+20260130 010950.559 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 011056.969 INFO             PET0 Finalizing ESMF
+20260130 011200.762 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 011200.762 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 011200.762 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 011200.762 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 011200.762 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 011200.762 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 011200.762 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 011200.762 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 011200.762 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 011200.762 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 011200.762 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 011200.762 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 011200.762 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 011200.762 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 011200.762 INFO             PET0 ESMF_PIO                    : enabled
+20260130 011200.762 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 011200.762 INFO             PET0 Finalizing ESMF
+20260130 011202.119 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 011202.119 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 011202.119 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 011202.119 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 011202.119 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 011202.119 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 011202.119 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 011202.119 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 011202.119 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 011202.119 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 011202.119 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 011202.119 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 011202.119 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 011202.119 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 011202.119 INFO             PET0 ESMF_PIO                    : enabled
+20260130 011202.119 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 011202.119 INFO             PET0 Finalizing ESMF
+20260130 011203.498 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 011203.498 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 011203.498 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 011203.498 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 011203.498 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 011203.498 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 011203.498 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 011203.498 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 011203.498 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 011203.498 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 011203.498 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 011203.498 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 011203.498 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 011203.498 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 011203.498 INFO             PET0 ESMF_PIO                    : enabled
+20260130 011203.498 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 011310.632 INFO             PET0 Finalizing ESMF
+20260130 012159.433 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 012159.433 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 012159.433 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 012159.433 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 012159.433 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 012159.433 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 012159.433 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 012159.433 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 012159.433 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 012159.433 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 012159.433 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 012159.433 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 012159.433 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 012159.433 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 012159.433 INFO             PET0 ESMF_PIO                    : enabled
+20260130 012159.433 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 012159.433 INFO             PET0 Finalizing ESMF
+20260130 012200.824 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 012200.824 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 012200.824 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 012200.824 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 012200.824 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 012200.824 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 012200.824 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 012200.824 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 012200.824 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 012200.824 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 012200.824 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 012200.824 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 012200.824 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 012200.824 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 012200.824 INFO             PET0 ESMF_PIO                    : enabled
+20260130 012200.824 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 012200.824 INFO             PET0 Finalizing ESMF
+20260130 012202.225 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 012202.225 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 012202.225 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 012202.225 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 012202.225 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 012202.225 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 012202.225 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 012202.225 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 012202.225 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 012202.225 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 012202.225 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 012202.225 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 012202.225 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 012202.225 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 012202.225 INFO             PET0 ESMF_PIO                    : enabled
+20260130 012202.225 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 012309.428 INFO             PET0 Finalizing ESMF
+20260130 013233.957 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 013233.957 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 013233.957 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 013233.957 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 013233.957 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 013233.957 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 013233.957 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 013233.957 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 013233.957 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 013233.957 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 013233.957 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 013233.957 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 013233.957 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 013233.957 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 013233.957 INFO             PET0 ESMF_PIO                    : enabled
+20260130 013233.957 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 013233.957 INFO             PET0 Finalizing ESMF
+20260130 013253.413 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 013253.413 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 013253.413 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 013253.413 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 013253.413 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 013253.413 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 013253.413 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 013253.413 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 013253.413 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 013253.413 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 013253.413 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 013253.413 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 013253.413 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 013253.413 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 013253.413 INFO             PET0 ESMF_PIO                    : enabled
+20260130 013253.413 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 013253.413 INFO             PET0 Finalizing ESMF
+20260130 013253.930 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 013253.930 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 013253.930 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 013253.930 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 013253.930 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 013253.930 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 013253.930 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 013253.930 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 013253.930 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 013253.930 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 013253.930 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 013253.930 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 013253.930 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 013253.930 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 013253.930 INFO             PET0 ESMF_PIO                    : enabled
+20260130 013253.930 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 013253.930 INFO             PET0 Finalizing ESMF
+20260130 013254.499 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 013254.499 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 013254.499 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 013254.499 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 013254.499 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 013254.499 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 013254.499 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 013254.499 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 013254.499 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 013254.499 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 013254.499 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 013254.499 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 013254.499 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 013254.499 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 013254.499 INFO             PET0 ESMF_PIO                    : enabled
+20260130 013254.499 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 013402.718 INFO             PET0 Finalizing ESMF
+20260130 015812.212 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 015812.212 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 015812.212 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 015812.212 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 015812.212 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 015812.212 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 015812.212 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 015812.212 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 015812.212 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 015812.212 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 015812.212 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 015812.212 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 015812.212 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 015812.212 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 015812.212 INFO             PET0 ESMF_PIO                    : enabled
+20260130 015812.212 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 015812.212 INFO             PET0 Finalizing ESMF
+20260130 015812.749 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 015812.749 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 015812.749 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 015812.749 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 015812.749 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 015812.749 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 015812.749 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 015812.749 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 015812.749 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 015812.749 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 015812.750 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 015812.750 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 015812.750 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 015812.750 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 015812.750 INFO             PET0 ESMF_PIO                    : enabled
+20260130 015812.750 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 015812.750 INFO             PET0 Finalizing ESMF
+20260130 015813.407 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 015813.407 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 015813.407 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 015813.407 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 015813.407 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 015813.407 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 015813.407 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 015813.407 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 015813.407 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 015813.407 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 015813.407 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 015813.407 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 015813.407 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 015813.407 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 015813.407 INFO             PET0 ESMF_PIO                    : enabled
+20260130 015813.407 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 015920.825 INFO             PET0 Finalizing ESMF
+20260130 020841.894 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 020841.894 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 020841.894 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 020841.894 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 020841.894 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 020841.894 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 020841.894 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 020841.894 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 020841.894 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 020841.894 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 020841.894 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 020841.894 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 020841.894 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 020841.894 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 020841.894 INFO             PET0 ESMF_PIO                    : enabled
+20260130 020841.894 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 020841.894 INFO             PET0 Finalizing ESMF
+20260130 020842.440 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 020842.440 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 020842.440 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 020842.440 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 020842.440 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 020842.440 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 020842.440 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 020842.440 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 020842.440 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 020842.440 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 020842.440 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 020842.440 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 020842.440 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 020842.440 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 020842.440 INFO             PET0 ESMF_PIO                    : enabled
+20260130 020842.440 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 020842.440 INFO             PET0 Finalizing ESMF
+20260130 020843.044 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 020843.044 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 020843.044 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 020843.044 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 020843.044 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 020843.044 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 020843.044 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 020843.044 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 020843.044 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 020843.044 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 020843.044 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 020843.044 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 020843.044 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 020843.044 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 020843.044 INFO             PET0 ESMF_PIO                    : enabled
+20260130 020843.044 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 020950.089 INFO             PET0 Finalizing ESMF
+20260130 021103.228 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 021103.228 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 021103.228 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 021103.228 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 021103.228 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 021103.228 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 021103.228 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 021103.228 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 021103.228 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 021103.228 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 021103.228 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 021103.228 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 021103.228 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 021103.228 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 021103.228 INFO             PET0 ESMF_PIO                    : enabled
+20260130 021103.228 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 021103.228 INFO             PET0 Finalizing ESMF
+20260130 021103.793 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 021103.794 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 021103.794 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 021103.794 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 021103.794 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 021103.794 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 021103.794 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 021103.794 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 021103.794 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 021103.794 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 021103.794 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 021103.794 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 021103.794 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 021103.794 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 021103.794 INFO             PET0 ESMF_PIO                    : enabled
+20260130 021103.794 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 021103.794 INFO             PET0 Finalizing ESMF
+20260130 021104.438 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 021104.438 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 021104.438 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 021104.438 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 021104.438 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 021104.438 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 021104.438 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 021104.438 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 021104.438 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 021104.438 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 021104.438 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 021104.438 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 021104.438 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 021104.438 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 021104.438 INFO             PET0 ESMF_PIO                    : enabled
+20260130 021104.438 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 021211.464 INFO             PET0 Finalizing ESMF
+20260130 104812.524 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 104812.524 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 104812.524 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 104812.524 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 104812.524 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 104812.524 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 104812.524 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 104812.524 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 104812.524 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 104812.524 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 104812.526 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 104812.526 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 104812.526 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 104812.526 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 104812.526 INFO             PET0 ESMF_PIO                    : enabled
+20260130 104812.526 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 104812.526 INFO             PET0 Finalizing ESMF
+20260130 104813.086 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 104813.086 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 104813.086 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 104813.086 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 104813.086 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 104813.086 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 104813.086 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 104813.086 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 104813.086 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 104813.086 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 104813.086 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 104813.086 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 104813.086 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 104813.086 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 104813.086 INFO             PET0 ESMF_PIO                    : enabled
+20260130 104813.086 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 104813.086 INFO             PET0 Finalizing ESMF
+20260130 104813.623 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 104813.623 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 104813.623 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 104813.623 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 104813.623 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 104813.623 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 104813.623 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 104813.623 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 104813.623 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 104813.623 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 104813.623 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 104813.623 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 104813.623 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 104813.623 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 104813.623 INFO             PET0 ESMF_PIO                    : enabled
+20260130 104813.623 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 104918.143 INFO             PET0 Finalizing ESMF
+20260130 105757.629 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 105757.629 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 105757.629 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 105757.629 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 105757.629 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 105757.629 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 105757.629 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 105757.629 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 105757.629 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 105757.629 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 105757.629 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 105757.629 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 105757.629 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 105757.629 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 105757.629 INFO             PET0 ESMF_PIO                    : enabled
+20260130 105757.629 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 105757.629 INFO             PET0 Finalizing ESMF
+20260130 105758.164 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 105758.164 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 105758.164 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 105758.164 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 105758.164 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 105758.164 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 105758.164 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 105758.164 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 105758.164 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 105758.164 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 105758.165 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 105758.165 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 105758.165 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 105758.165 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 105758.165 INFO             PET0 ESMF_PIO                    : enabled
+20260130 105758.165 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 105758.165 INFO             PET0 Finalizing ESMF
+20260130 105758.714 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 105758.714 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 105758.714 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 105758.714 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 105758.714 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 105758.714 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 105758.714 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 105758.714 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 105758.714 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 105758.714 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 105758.714 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 105758.714 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 105758.714 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 105758.714 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 105758.714 INFO             PET0 ESMF_PIO                    : enabled
+20260130 105758.714 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 105909.570 INFO             PET0 Finalizing ESMF
+20260130 110138.060 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110138.060 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110138.060 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110138.060 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110138.060 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110138.060 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110138.060 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110138.060 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110138.060 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110138.060 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110138.061 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110138.061 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110138.061 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110138.061 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110138.061 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110138.061 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 110138.061 INFO             PET0 Finalizing ESMF
+20260130 110138.578 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110138.578 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110138.578 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110138.578 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110138.578 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110138.578 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110138.578 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110138.578 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110138.578 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110138.578 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110138.578 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110138.578 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110138.578 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110138.578 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110138.578 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110138.578 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 110138.578 INFO             PET0 Finalizing ESMF
+20260130 110139.188 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110139.188 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110139.188 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110139.188 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110139.188 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110139.188 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110139.188 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110139.188 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110139.188 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110139.188 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110139.188 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110139.188 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110139.188 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110139.188 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110139.188 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110139.188 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 110252.837 INFO             PET0 Finalizing ESMF
+20260130 110452.182 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110452.182 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110452.182 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110452.182 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110452.182 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110452.182 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110452.182 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110452.182 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110452.182 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110452.182 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110452.182 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110452.182 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110452.182 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110452.182 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110452.182 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110452.182 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 110452.182 INFO             PET0 Finalizing ESMF
+20260130 110452.744 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110452.744 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110452.744 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110452.744 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110452.744 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110452.744 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110452.744 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110452.744 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110452.744 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110452.744 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110452.744 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110452.744 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110452.744 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110452.744 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110452.744 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110452.744 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 110452.744 INFO             PET0 Finalizing ESMF
+20260130 110453.345 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110453.345 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110453.345 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110453.345 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110453.345 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110453.345 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110453.345 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110453.345 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110453.345 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110453.345 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110453.345 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110453.345 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110453.345 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110453.345 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110453.345 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110453.345 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 110606.801 INFO             PET0 Finalizing ESMF
+20260130 110702.513 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110702.513 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110702.513 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110702.513 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110702.513 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110702.513 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110702.513 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110702.513 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110702.513 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110702.513 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110702.513 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110702.513 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110702.513 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110702.513 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110702.513 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110702.513 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 110702.513 INFO             PET0 Finalizing ESMF
+20260130 110703.072 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110703.072 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110703.072 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110703.072 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110703.072 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110703.072 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110703.072 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110703.072 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110703.072 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110703.072 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110703.072 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110703.072 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110703.072 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110703.072 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110703.072 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110703.072 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 110703.073 INFO             PET0 Finalizing ESMF
+20260130 110703.669 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110703.669 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110703.669 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110703.669 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110703.669 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110703.669 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110703.669 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110703.669 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110703.669 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110703.669 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110703.669 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110703.669 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110703.669 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110703.669 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110703.669 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110703.669 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 110816.903 INFO             PET0 Finalizing ESMF
+20260130 110903.630 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110903.630 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110903.630 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110903.630 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110903.630 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110903.630 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110903.630 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110903.630 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110903.630 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110903.630 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110903.630 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110903.631 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110903.631 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110903.631 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110903.631 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110903.631 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 110903.631 INFO             PET0 Finalizing ESMF
+20260130 110904.162 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110904.162 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110904.162 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110904.162 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110904.162 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110904.162 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110904.162 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110904.162 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110904.162 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110904.162 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110904.162 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110904.162 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110904.162 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110904.162 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110904.162 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110904.162 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 110904.163 INFO             PET0 Finalizing ESMF
+20260130 110904.781 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110904.781 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 110904.781 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 110904.781 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 110904.781 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 110904.781 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 110904.781 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 110904.781 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 110904.781 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 110904.781 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 110904.781 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 110904.781 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 110904.781 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 110904.781 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 110904.781 INFO             PET0 ESMF_PIO                    : enabled
+20260130 110904.781 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 111017.190 INFO             PET0 Finalizing ESMF
+20260130 111208.930 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111208.930 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 111208.930 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 111208.930 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 111208.930 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 111208.930 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111208.930 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 111208.930 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 111208.930 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 111208.930 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 111208.930 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 111208.930 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 111208.930 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 111208.930 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 111208.930 INFO             PET0 ESMF_PIO                    : enabled
+20260130 111208.930 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 111208.931 INFO             PET0 Finalizing ESMF
+20260130 111209.466 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111209.466 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 111209.466 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 111209.466 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 111209.466 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 111209.466 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111209.466 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 111209.466 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 111209.466 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 111209.466 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 111209.466 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 111209.466 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 111209.466 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 111209.466 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 111209.466 INFO             PET0 ESMF_PIO                    : enabled
+20260130 111209.466 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 111209.466 INFO             PET0 Finalizing ESMF
+20260130 111210.056 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111210.056 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 111210.056 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 111210.056 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 111210.056 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 111210.056 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111210.056 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 111210.056 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 111210.056 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 111210.056 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 111210.056 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 111210.056 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 111210.056 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 111210.056 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 111210.056 INFO             PET0 ESMF_PIO                    : enabled
+20260130 111210.056 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 111322.593 INFO             PET0 Finalizing ESMF
+20260130 111707.873 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111707.873 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 111707.873 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 111707.873 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 111707.873 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 111707.873 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111707.873 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 111707.873 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 111707.873 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 111707.873 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 111707.873 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 111707.873 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 111707.873 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 111707.873 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 111707.873 INFO             PET0 ESMF_PIO                    : enabled
+20260130 111707.873 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 111707.874 INFO             PET0 Finalizing ESMF
+20260130 111708.420 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111708.420 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 111708.420 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 111708.420 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 111708.420 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 111708.420 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111708.420 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 111708.420 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 111708.420 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 111708.420 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 111708.420 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 111708.420 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 111708.420 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 111708.420 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 111708.420 INFO             PET0 ESMF_PIO                    : enabled
+20260130 111708.420 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 111708.420 INFO             PET0 Finalizing ESMF
+20260130 111709.061 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111709.061 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 111709.061 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 111709.061 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 111709.061 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 111709.061 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 111709.061 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 111709.061 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "09:57:59"
+20260130 111709.061 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/icelake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 111709.061 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 111709.061 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 111709.061 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 111709.061 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 111709.061 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 111709.061 INFO             PET0 ESMF_PIO                    : enabled
+20260130 111709.061 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 111821.867 INFO             PET0 Finalizing ESMF
+20260130 132135.168 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 132135.168 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 132135.168 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 132135.168 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 132135.168 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 132135.168 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 132135.168 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 132135.168 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "10:26:57"
+20260130 132135.168 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/skylake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 132135.168 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 132135.170 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 132135.170 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 132135.170 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 132135.170 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 132135.170 INFO             PET0 ESMF_PIO                    : enabled
+20260130 132135.170 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 132135.170 INFO             PET0 Finalizing ESMF
+20260130 132135.920 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 132135.920 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 132135.920 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 132135.920 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 132135.920 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 132135.920 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 132135.920 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 132135.920 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "10:26:57"
+20260130 132135.920 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/skylake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 132135.920 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 132135.921 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 132135.921 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 132135.921 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 132135.921 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 132135.921 INFO             PET0 ESMF_PIO                    : enabled
+20260130 132135.921 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 132135.921 INFO             PET0 Finalizing ESMF
+20260130 132136.674 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 132136.674 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20260130 132136.674 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20260130 132136.674 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20260130 132136.674 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20260130 132136.674 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20260130 132136.674 INFO             PET0 Running with ESMF Version   : 8.1.1
+20260130 132136.674 INFO             PET0 ESMF library build date/time: "Aug  7 2023" "10:26:57"
+20260130 132136.674 INFO             PET0 ESMF library build location : /vsc-hard-mounts/leuven-apps/rocky8/skylake/2021a/build/ESMF/8.1.1/intel-2021a/esmf-ESMF_8_1_1/
+20260130 132136.674 INFO             PET0 ESMF_COMM                   : intelmpi
+20260130 132136.674 INFO             PET0 ESMF_MOAB                   : enabled
+20260130 132136.674 INFO             PET0 ESMF_LAPACK                 : enabled
+20260130 132136.674 INFO             PET0 ESMF_NETCDF                 : enabled
+20260130 132136.674 INFO             PET0 ESMF_PNETCDF                : disabled
+20260130 132136.674 INFO             PET0 ESMF_PIO                    : enabled
+20260130 132136.674 INFO             PET0 ESMF_YAMLCPP                : enabled
+20260130 132309.216 INFO             PET0 Finalizing ESMF
